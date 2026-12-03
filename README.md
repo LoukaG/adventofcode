@@ -8,3 +8,4 @@ I'm using this repository to publish my solutions while exploring new programmin
 
 - **2024**: Go
 - **2025**: Rust
+- **2026**: Ruby
