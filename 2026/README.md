@@ -17,3 +17,4 @@ ruby dayX.rs
 
 - **Day 1**: [Challenge](https://adventofcode.com/2026/day/1) | Solution: [day1.rb](day1.rb) | ⭐⭐
 - **Day 2**: [Challenge](https://adventofcode.com/2026/day/2) | Solution: [day2.rb](day2.rb) | ⭐⭐
+- **Day 3**: [Challenge](https://adventofcode.com/2026/day/3) | Solution: [day3.rb](day3.rb) | ⭐
